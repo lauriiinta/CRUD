@@ -73,3 +73,4 @@ while True: #begalinis ciklas, kuris igalina funkcijos veikima vel ir vel
                     break
         case '5':
             break
+
